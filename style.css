@@ -9,21 +9,74 @@ body {
     background-color: #F5EBDD;
     color: #4B3025;
 }
-
 /* HEADER */
-
 header {
     background-color: #5C3A2E;
     color: #FFF4E5;
     text-align: center;
     padding: 25px;
 }
-
 header h1 {
     margin-bottom: 8px;
     font-size: 28px;
 }
-
 header p {
     font-size: 14px;
+}
+/* container kubwa -main */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 15px;
+    max-width: 1250px;
+    margin: 35px auto;
+    padding: 15px;
+}
+/* PANELS */
+.panel {
+    background-color: #EBDCC8;
+    border: 2px solid #A67C5B;
+    border-radius: 8px;
+    overflow: hidden;
+    min-height: 480px;
+}
+.panel h2 {
+    background-color: #5C3A2E;
+    color: #FFF4E5;
+    text-align: center;
+    padding: 12px;
+    font-size: 20px;
+}
+.section-content {
+    padding: 20px 15px;
+}
+/* FORM ELEMENTS */
+.form-group {
+    margin-bottom: 30px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+input,
+select {
+    padding: 9px;
+    border: 1px solid #A67C5B;
+    border-radius: 4px;
+    background-color: #FFF9F0;
+    color: #4B3025;
+    min-width: 0;
+    max-width: 100%;
+}
+input:focus,
+select:focus {
+    outline: 2px solid #A67C5B;
 }
