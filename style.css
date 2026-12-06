@@ -80,3 +80,16 @@ input:focus,
 select:focus {
     outline: 2px solid #A67C5B;
 }
+button {
+    background-color: #8B5E3C;
+    color: #FFF4E5;
+    border: none;
+    border-radius: 4px;
+    padding: 9px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+button:hover {
+    background-color: #5C3A2E;
+}
