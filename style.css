@@ -93,3 +93,47 @@ button {
 button:hover {
     background-color: #5C3A2E;
 }
+/* admin part  */
+.admin .input-group input[type="text"] {
+    flex: 1;
+    width: 100px;
+}
+
+.admin .input-group select {
+    flex: 1;
+    width: 100px;
+}
+
+.admin .input-group input[type="number"] {
+    width: 90px;
+}
+/* Checkout style */
+.new-transaction {
+    display: block;
+    margin: 0 auto 30px;
+    padding: 12px 25px;
+}
+.checkout .input-group select {
+    flex: 1;
+    width: 100px;
+}
+.checkout .input-group input {
+    width: 65px;
+}
+.number-pad {
+    display: grid;
+    grid-template-columns: repeat(3, 45px);
+    justify-content: center;
+    gap: 8px;
+    margin: 35px auto;
+}
+.number-btn {
+    padding: 12px;
+    font-size: 16px;
+}
+.pay-button {
+    display: block;
+    width: 120px;
+    margin: 35px auto 0;
+    padding: 12px;
+}

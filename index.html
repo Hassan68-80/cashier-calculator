@@ -53,7 +53,7 @@
 
             </div>
         </section>
-        <!-- CHECKOUT SECTION -->
+        <!-- CHECKOUT -->
         <section class="panel checkout">
             <h2>Checkout</h2>
 
@@ -97,6 +97,52 @@
                 </div>
 
                 <button id="payBtn" class="pay-button">Pay</button>
+
+            </div>
+        </section>
+        <!-- Receipt-->
+         <section class="panel receipt">
+            <h2>Receipt</h2>
+
+            <div class="section-content">
+
+                <div id="receiptContent" class="receipt-paper">
+
+                    <h3>RECEIPT</h3>
+
+                    <p class="receipt-message">
+                        No transaction yet.
+                    </p>
+
+                    <div class="receipt-details">
+                        <p>Date: <span id="receiptDate">--</span></p>
+                        <p>Time: <span id="receiptTime">--</span></p>
+                    </div>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Qty</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="receiptItems">
+                            <!-- Purchased products will appear here -->
+                        </tbody>
+                    </table>
+
+                    <div class="receipt-totals">
+                        <p>Subtotal: <span id="subtotal">$0.00</span></p>
+                        <p>Tax (5%): <span id="tax">$0.00</span></p>
+                        <h3>Grand Total: <span id="grandTotal">$0.00</span></h3>
+                    </div>
+
+                    <p class="thank-you">Thank you for shopping!</p>
+
+                </div>
 
             </div>
         </section>
