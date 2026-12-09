@@ -134,7 +134,7 @@ button:hover {
 .pay-button {
     display: block;
     width: 120px;
-    margin: 35px auto 0;
+    margin: 35px 0 2px auto;
     padding: 12px;
 }
 /* Receipt stl */
