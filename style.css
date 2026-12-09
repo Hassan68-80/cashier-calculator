@@ -174,7 +174,7 @@ table {
 }
 
 th,
-td {
+td { 
     border-bottom: 1px solid #D5BFA6;
     padding: 7px 3px;
     text-align: center;
@@ -204,3 +204,18 @@ th {
     margin-top: 15px;
 }
 
+#my-footer {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  width: 300px;
+  margin-left: -150px; 
+  padding: 10px;
+  text-align: center;
+  animation: slide 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes slide {
+  from { transform: translateX(-15px); }
+  to   { transform: translateX(15px); }
+}
