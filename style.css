@@ -137,3 +137,70 @@ button:hover {
     margin: 35px auto 0;
     padding: 12px;
 }
+/* Receipt stl */
+.receipt-paper {
+    background-color: #FFF9F0;
+    padding: 15px;
+    border: 1px dashed #A67C5B;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.receipt-paper h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #5C3A2E;
+}
+
+.receipt-message {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.receipt-details {
+    margin-bottom: 15px;
+}
+
+.receipt-details p {
+    margin-bottom: 5px;
+}
+
+/* RECEIPT TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th,
+td {
+    border-bottom: 1px solid #D5BFA6;
+    padding: 7px 3px;
+    text-align: center;
+}
+
+th {
+    background-color: #EBDCC8;
+    color: #5C3A2E;
+}
+
+.receipt-totals {
+    border-top: 1px solid #A67C5B;
+    padding-top: 12px;
+}
+
+.receipt-totals p {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.receipt-totals h3 {
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
